@@ -1,0 +1,13 @@
+div {
+	border-width: 2px;
+	border-radius: 3px;
+	border-color: turquoise;
+	border-style: groove;
+}
+
+p {
+	color: blue;
+	margin: 16px;
+	text-decoration-line: underline;
+  	text-decoration-color: purple;
+}
