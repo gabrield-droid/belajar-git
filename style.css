@@ -2,7 +2,7 @@ div {
 	border-width: 2px;
 	border-radius: 3px;
 	border-color: turquoise;
-	border-style: groove;
+	border-style: ridge;
 }
 
 p {
