@@ -9,6 +9,6 @@ div {
 p {
 	color: blue;
 	margin: 16px;
-	text-decoration-line: underline;
+	text-decoration-line: line-through;
   	text-decoration-color: purple;
 }
